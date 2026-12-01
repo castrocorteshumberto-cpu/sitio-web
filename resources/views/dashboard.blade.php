@@ -19,13 +19,20 @@
                 <dt>Servidor</dt>
                 <dd>{{ config('app.site_id') }}</dd>
 
-                <dt>Base de datos</dt>
-                <dd>{{ config('database.connections.mysql.host') }}:{{ config('database.connections.mysql.port') }} / {{ config('database.connections.mysql.database') }}</dd>
+                <dt>Escritura</dt>
+                <dd>{{ config('database.connections.mysql.write.host.0') }}:{{ config('database.connections.mysql.port') }}</dd>
+
+                <dt>Lectura</dt>
+                <dd>{{ config('database.connections.mysql.read.host.0') }}:{{ config('database.connections.mysql.port') }}</dd>
 
                 <dt>Hostname</dt>
                 <dd>{{ gethostname() }}</dd>
             </dl>
         </div>
+
+        <p class="enlace">
+            <a href="{{ route('seguridad.index') }}">Seguridad de la cuenta (2FA)</a>
+        </p>
 
         <form class="salir" method="POST" action="{{ route('logout') }}">
             @csrf
