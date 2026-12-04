@@ -8,7 +8,7 @@
         <p class="intro">
             Sesión activa en el <strong>Servidor {{ config('app.site_id') }}</strong>.
             Refresca el navegador unas veces: el balanceador puede enviarte al otro nodo
-            y tu sesión debe seguir válida, porque vive en la base de datos.
+            y tu sesión debe seguir válida, porque el navegador conserva la cookie de sesión.
         </p>
 
         <div class="datos">
