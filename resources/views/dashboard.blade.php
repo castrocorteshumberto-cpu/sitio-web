@@ -19,6 +19,9 @@
                 <dt>Servidor</dt>
                 <dd>{{ config('app.site_id') }}</dd>
 
+                <dt>Región</dt>
+                <dd>{{ config('app.region') }}</dd>
+
                 <dt>Escritura</dt>
                 <dd>{{ config('database.connections.mysql.write.host.0') }}:{{ config('database.connections.mysql.port') }}</dd>
 

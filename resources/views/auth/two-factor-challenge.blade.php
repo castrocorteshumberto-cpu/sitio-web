@@ -6,7 +6,8 @@
     <div class="tarjeta">
         <h1>Verificación en dos pasos</h1>
         <p class="intro">
-            Escribe el código de 6 dígitos de tu aplicación autenticadora.
+            Escribe el código de 6 dígitos de tu aplicación autenticadora.<br>
+            <strong>{{ config('app.region') }}</strong> · Servidor {{ config('app.site_id') }}
         </p>
 
         @if ($errors->any())

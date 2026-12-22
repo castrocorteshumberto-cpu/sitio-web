@@ -29,6 +29,18 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Región visible del bloque
+    |--------------------------------------------------------------------------
+    |
+    | Se muestra en login, 2FA y dashboard. El examen pide identificar la
+    | región (Estados Unidos / México, Europa o VPN) en el acceso y la sesión.
+    |
+    */
+
+    'region' => env('APP_REGION', 'Estados Unidos / México'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Application Environment
     |--------------------------------------------------------------------------
     |

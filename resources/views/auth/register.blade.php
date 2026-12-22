@@ -6,7 +6,8 @@
     <div class="tarjeta">
         <h1>Crear cuenta</h1>
         <p class="intro">
-            Registro atendido por el <strong>Servidor {{ config('app.site_id') }}</strong>.
+            Registro atendido por el <strong>Servidor {{ config('app.site_id') }}</strong> ·
+            Región <strong>{{ config('app.region') }}</strong>.
         </p>
 
         @if ($errors->any())

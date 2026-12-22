@@ -6,7 +6,8 @@
     <div class="tarjeta">
         <h1>Iniciar sesión</h1>
         <p class="intro">
-            Atendido por el <strong>Servidor {{ config('app.site_id') }}</strong>.
+            Atendido por el <strong>Servidor {{ config('app.site_id') }}</strong> ·
+            Región <strong>{{ config('app.region') }}</strong>.
             Necesitas una cuenta para ver el contenido.
         </p>
 

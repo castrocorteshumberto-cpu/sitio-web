@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', 'Practica BD') &middot; Servidor {{ config('app.site_id') }}</title>
+    <title>@yield('title', 'Practica BD') &middot; {{ config('app.region') }} &middot; Servidor {{ config('app.site_id') }}</title>
     <style>
         :root {
             --fondo: #f4f6f8;
@@ -177,7 +177,7 @@
 <body>
     <header>
         <span class="marca">Practica BD</span>
-        <span class="badge">Servidor {{ config('app.site_id') }}</span>
+        <span class="badge">{{ config('app.region') }} · Servidor {{ config('app.site_id') }}</span>
     </header>
 
     <main>
